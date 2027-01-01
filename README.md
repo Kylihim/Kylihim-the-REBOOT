@@ -1,2 +1,2 @@
-# Kylihim-the-REBOOT
-a Fraymakers project, kept with Peptide
+# Kylihim (the REBOOT)
+The previous Kylihim feels oldish (and the files are still emprisoned); so i reboot the guy of mine!!!
