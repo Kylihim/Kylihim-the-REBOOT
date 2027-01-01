@@ -3,9 +3,9 @@
     {
       "$id": "f5f1da9c-1031-4417-be62-1f0eef4451d6",
       "layers": [
+        "66a67b29-bf4f-492c-b701-853009c85b41",
         "364f7d26-50ec-477e-8706-36dc0ce5b178",
-        "983d934f-e6c0-40fb-8a00-4cac7d0945a5",
-        "66a67b29-bf4f-492c-b701-853009c85b41"
+        "983d934f-e6c0-40fb-8a00-4cac7d0945a5"
       ],
       "name": "revival",
       "pluginMetadata": {
@@ -43464,7 +43464,8 @@
     {
       "$id": "9afdbdc5-b3fc-447a-bd7e-5530921bcbd1",
       "length": 1,
-      "pluginMetadata": {},
+      "pluginMetadata": {
+      },
       "symbol": "f8aae93d-7e29-46e4-800b-8796bda7e64e",
       "tweenType": "LINEAR",
       "tweened": false,
@@ -56098,7 +56099,8 @@
       ],
       "locked": false,
       "name": "Kylihim1",
-      "pluginMetadata": {},
+      "pluginMetadata": {
+      },
       "type": "IMAGE"
     }
   ],
@@ -56109,7 +56111,7 @@
   "pluginMetadata": {
     "com.fraymakers.FraymakersMetadata": {
       "objectType": "CHARACTER",
-      "version": "0.4.0"
+      "version": "0.5.0"
     }
   },
   "plugins": [
@@ -107511,7 +107513,8 @@
       "imageAsset": "e7ed7029-a8e9-4091-aa2e-7fdd997eae2f",
       "pivotX": 238,
       "pivotY": 279,
-      "pluginMetadata": {},
+      "pluginMetadata": {
+      },
       "rotation": 0,
       "scaleX": 0.278,
       "scaleY": 0.278,

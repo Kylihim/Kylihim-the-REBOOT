@@ -1,13 +1,103 @@
 {
-  "colors": [],
+  "colors": [
+    {
+      "$id": "2b5e9817-320c-438a-9df8-0702a1ae4802",
+      "color": "0xFF2B2B2B",
+      "name": "Hair",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "1758c710-31c9-4e8f-938f-140b01aa1fcc",
+      "color": "0xFF525252",
+      "name": "Shoes",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "6ebc75e0-3964-4f19-8cff-0256424bbbe6",
+      "color": "0xFF682500",
+      "name": "Body",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "f328f6f8-1548-4138-8f12-bf8cfa39f05b",
+      "color": "0xFFFFFFFF",
+      "name": "Pants",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "b6668470-14c6-45de-b425-98f3f57cd3eb",
+      "color": "0xFF00A40A",
+      "name": "Shirt1",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "44e7ea49-2b96-491c-ad9a-c15c871e12cc",
+      "color": "0xFFECFF00",
+      "name": "Shirt2",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "9f950ffd-5130-4ff4-ae89-9df9e166de14",
+      "color": "0xFF0800FF",
+      "name": "Shirt3",
+      "pluginMetadata": {
+      }
+    },
+    {
+      "$id": "72eb83a6-3bf4-48c5-a7f3-619362741c18",
+      "color": "0xFFFF0000",
+      "name": "Shirt4",
+      "pluginMetadata": {
+      }
+    }
+  ],
   "export": true,
   "guid": "358b35e3-39b6-4c21-ba01-4ca9c7dbac2d",
   "id": "kylihim2Costumes",
-  "imageAsset": "02c5efd0-5dfe-443a-afeb-cba2c075e874",
+  "imageAsset": "e7ed7029-a8e9-4091-aa2e-7fdd997eae2f",
   "maps": [
     {
       "$id": "08954231-a459-49d3-8cdf-b57795a5399f",
-      "colors": [],
+      "colors": [
+        {
+          "paletteColorId": "2b5e9817-320c-438a-9df8-0702a1ae4802",
+          "targetColor": "0xFF000000"
+        },
+        {
+          "paletteColorId": "1758c710-31c9-4e8f-938f-140b01aa1fcc",
+          "targetColor": "0xFF000000"
+        },
+        {
+          "paletteColorId": "6ebc75e0-3964-4f19-8cff-0256424bbbe6",
+          "targetColor": "0xFF682500"
+        },
+        {
+          "paletteColorId": "f328f6f8-1548-4138-8f12-bf8cfa39f05b",
+          "targetColor": "0xFFFFFFFF"
+        },
+        {
+          "paletteColorId": "b6668470-14c6-45de-b425-98f3f57cd3eb",
+          "targetColor": "0xFF00A40A"
+        },
+        {
+          "paletteColorId": "44e7ea49-2b96-491c-ad9a-c15c871e12cc",
+          "targetColor": "0xFFFFFFFF"
+        },
+        {
+          "paletteColorId": "9f950ffd-5130-4ff4-ae89-9df9e166de14",
+          "targetColor": "0xFF00A40A"
+        },
+        {
+          "paletteColorId": "72eb83a6-3bf4-48c5-a7f3-619362741c18",
+          "targetColor": "0xFFFFFFFF"
+        }
+      ],
       "name": "Base",
       "pluginMetadata": {
         "com.fraymakers.FraymakersMetadata": {
@@ -18,12 +108,13 @@
   ],
   "pluginMetadata": {
     "com.fraymakers.FraymakersMetadata": {
-      "version": "0.3.1"
+      "version": "0.5.0"
     }
   },
   "plugins": [
     "com.fraymakers.FraymakersMetadata"
   ],
-  "tags": [],
+  "tags": [
+  ],
   "version": 1
 }
