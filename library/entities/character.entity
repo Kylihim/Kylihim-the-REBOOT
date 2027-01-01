@@ -26,10 +26,8 @@
     {
       "$id": "3a6d498f-aa02-4065-84ae-11f7df28b008",
       "layers": [
-        "4e323532-dcf7-4696-a7ba-eb449e0ec2fb",
-        "ea768e35-d6cf-4631-97d4-dee9274fe2fe",
-        "5292ff33-79f1-40f3-bcf7-a4987f67ef51",
-        "9a0dd3a5-46f1-47ef-a176-c0af8317a522"
+        "b83bb00f-b7ca-493e-aec6-de9ffe941242",
+        "de68bb53-cfda-491c-b0f2-546e214bb0e1"
       ],
       "name": "stand",
       "pluginMetadata": {
@@ -1652,36 +1650,6 @@
       "type": "IMAGE"
     },
     {
-      "$id": "321c4d43-aee1-4f4c-b9fe-729e729afb31",
-      "length": 210,
-      "pluginMetadata": {
-      },
-      "symbol": "cbba3953-7f87-4718-bef2-5e9c18f3768c",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "b2a2cda6-a4c3-4cf4-bf43-393a093891ba",
-      "length": 69,
-      "pluginMetadata": {
-      },
-      "symbol": "6a53da6c-2374-435a-ba8b-629d333e8866",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "fdd5feb1-f2a1-46a8-91af-0e6cfe61b202",
-      "length": 210,
-      "pluginMetadata": {
-      },
-      "symbol": "d5f95589-1e06-4b89-adc1-d3fc9fcdd847",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "COLLISION_BOX"
-    },
-    {
       "$id": "aab2456d-9e40-4644-88f6-e2cbea3bca83",
       "code": "//TEAM FRAY NOTE - standard length for this animation is 75 frames. You can make it shorter if you'd like, and as soon as it ends it will jump to the character's \"stand\" animation. Anything longer than 75 frames gets cut off by \"stand\" at the 75th frame (which is when the match starts and the character becomes actionable).",
       "length": 1,
@@ -2288,30 +2256,6 @@
       "tweenType": "LINEAR",
       "tweened": false,
       "type": "COLLISION_BOX"
-    },
-    {
-      "$id": "235264de-74a9-44a1-a8a1-117dc90f29c3",
-      "code": "//TEAM FRAY NOTE - Fraymakers' implementation for blinking is contained within the same timeline and uses random number checks for more natural blink variation. You could also use this type of timeline code to easily implement separate \"waiting\" motions for the character. ",
-      "length": 1,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
-    },
-    {
-      "$id": "ae002eaa-4e75-498e-8859-7af02f2ff2b6",
-      "code": "//blink 1\r\n\r\n//Generates a number between 0 and 1, if the value is greater than or equal to .20 it jumps back to the start of the stand animation. Basically, a 1/5th chance that the timeline will continue forward into the first blink.\r\nif(Random.getValue() >= .20){ \r\n  self.playFrame(1);\r\n}",
-      "length": 1,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
-    },
-    {
-      "$id": "d684593c-a0fe-4093-9ea9-6748bfb27a14",
-      "code": "",
-      "length": 70,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
     },
     {
       "$id": "20ad134f-8da2-4ce0-baed-b78c586a63bc",
@@ -6424,142 +6368,6 @@
       "tweenType": "LINEAR",
       "tweened": false,
       "type": "COLLISION_BOX"
-    },
-    {
-      "$id": "2ab76a96-257c-4e78-8e83-764eb3e58de6",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "d18f653d-42b7-434f-9f65-cc8678e60825",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "b6f97c78-a75c-49aa-bb5f-2670b084fadc",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "e4d784d1-1724-4077-80b7-480955343b30",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "2d2dbb79-ff03-4392-95a0-51b30606ecfe",
-      "length": 65,
-      "pluginMetadata": {
-      },
-      "symbol": "f797ea99-9e54-4308-8aed-659b935b780b",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "cb1a6e74-097c-4c36-9779-cc1d96fd6dae",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "afb9712c-d902-4a0b-94c7-45f06aaf32ba",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "df7570de-77e9-4aee-a690-b23eda47eec5",
-      "code": "//blink 2\r\n\r\n//Generates a number between 0 and 1, if the value is greater than or equal to .25 it jumps back to the start of the stand animation. Basically, a 1/4th chance that the timeline will continue forward into the second blink. Compounded with the probability from the first blink, there's a 1/20th chance you will reach the second blink. You can configure this logic to affect the probability however you'd like, or consider other options like omitting the code altogether for a standard loop or implement your own blinking/waiting system.\r\n\r\nif(Random.getValue() >= .25){ \r\n  self.playFrame(1);\r\n}\r\n",
-      "length": 1,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
-    },
-    {
-      "$id": "2892fcd9-7504-4dbe-9da8-bc7040289b58",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "e9e5cdae-be85-4104-967d-afc37eeca2db",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "01315f95-aab4-4256-9164-4ce00f40e384",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "0049f588-2af7-4bbe-9fae-375d933d94ce",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "a3cba7e2-958d-4c6a-b705-e05159447999",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "a1678518-ef67-42c9-b8ff-caaf327e1c76",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "126c3fd3-1a8c-4c43-995d-518cd8f7f0b8",
-      "length": 9,
-      "pluginMetadata": {
-      },
-      "symbol": "45409eb7-201e-4c5a-b166-9bf748ccf011",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "21a3c7a3-b1d3-4b49-bb8b-6f0ba85c17c6",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "7b32ccd2-f3cc-467d-94ea-95555be2f582",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "f485adb5-a87e-4510-8e73-838849a68a26",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "524b9be9-5efe-4eb8-afac-5f74b2110fe9",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "af482bd5-16c8-41e8-9685-7f2ac0bd2e75",
-      "length": 2,
-      "pluginMetadata": {
-      },
-      "symbol": "7a487f1b-4a81-4478-93cf-ab2496cfc2f0",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "7c7aa353-bec1-44b0-8727-8daff6e23171",
-      "length": 49,
-      "pluginMetadata": {
-      },
-      "symbol": "d87335ed-ace1-4e97-bc58-90ca9509ad00",
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
-    },
-    {
-      "$id": "e79fb3e1-d031-4258-8d28-25a80a93a0be",
-      "code": "",
-      "length": 69,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
     },
     {
       "$id": "c6a7e359-cb8a-4e9a-b5bd-20bf9d58882a",
@@ -41354,14 +41162,6 @@
       "type": "FRAME_SCRIPT"
     },
     {
-      "$id": "867925dc-c09c-448c-af8f-a5e25e86b768",
-      "code": "",
-      "length": 68,
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
-    },
-    {
       "$id": "27d5ca61-79f7-4689-afe7-7b17d656ccd8",
       "code": "//TEAM FRAY NOTE - animate this with the character moving from facing left to facing right.",
       "length": 1,
@@ -43470,6 +43270,51 @@
       "tweenType": "LINEAR",
       "tweened": false,
       "type": "IMAGE"
+    },
+    {
+      "$id": "d3b65f4c-884c-4d10-b304-832062769fbf",
+      "length": 60,
+      "pluginMetadata": {},
+      "symbol": "c834439e-d9d8-4c33-8e9e-e5c0e33b226b",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "COLLISION_BOX"
+    },
+    {
+      "$id": "bea38d3c-5389-4f54-837f-802163651c11",
+      "length": 19,
+      "pluginMetadata": {},
+      "symbol": "9a9f5bc2-4693-494f-b973-6a736132ee78",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "IMAGE"
+    },
+    {
+      "$id": "2566277d-8a67-424d-8ae2-4a8b38a403d2",
+      "length": 7,
+      "pluginMetadata": {},
+      "symbol": "0d1f9ed0-579c-43da-9ad6-b1057364dd74",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "IMAGE"
+    },
+    {
+      "$id": "2add34d1-7ab0-4b65-84f5-d1b47f925eba",
+      "length": 28,
+      "pluginMetadata": {},
+      "symbol": "d84a7a7f-0fda-4972-8732-e570cba4bc99",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "IMAGE"
+    },
+    {
+      "$id": "1e81a5f6-0776-488f-8d6a-99b56ba68ec8",
+      "length": 6,
+      "pluginMetadata": {},
+      "symbol": "39ebf025-fa50-4377-a8f4-a193850066cd",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "IMAGE"
     }
   ],
   "layers": [
@@ -43546,60 +43391,6 @@
       "pluginMetadata": {
       },
       "type": "IMAGE"
-    },
-    {
-      "$id": "4e323532-dcf7-4696-a7ba-eb449e0ec2fb",
-      "hidden": false,
-      "keyframes": [
-        "321c4d43-aee1-4f4c-b9fe-729e729afb31"
-      ],
-      "locked": false,
-      "name": "Image Layer",
-      "pluginMetadata": {
-      },
-      "type": "IMAGE"
-    },
-    {
-      "$id": "ea768e35-d6cf-4631-97d4-dee9274fe2fe",
-      "hidden": false,
-      "keyframes": [
-        "b2a2cda6-a4c3-4cf4-bf43-393a093891ba",
-        "2ab76a96-257c-4e78-8e83-764eb3e58de6",
-        "b6f97c78-a75c-49aa-bb5f-2670b084fadc",
-        "cb1a6e74-097c-4c36-9779-cc1d96fd6dae",
-        "2d2dbb79-ff03-4392-95a0-51b30606ecfe",
-        "2892fcd9-7504-4dbe-9da8-bc7040289b58",
-        "01315f95-aab4-4256-9164-4ce00f40e384",
-        "a3cba7e2-958d-4c6a-b705-e05159447999",
-        "126c3fd3-1a8c-4c43-995d-518cd8f7f0b8",
-        "21a3c7a3-b1d3-4b49-bb8b-6f0ba85c17c6",
-        "f485adb5-a87e-4510-8e73-838849a68a26",
-        "af482bd5-16c8-41e8-9685-7f2ac0bd2e75",
-        "7c7aa353-bec1-44b0-8727-8daff6e23171"
-      ],
-      "locked": false,
-      "name": "Image Layer",
-      "pluginMetadata": {
-      },
-      "type": "IMAGE"
-    },
-    {
-      "$id": "5292ff33-79f1-40f3-bcf7-a4987f67ef51",
-      "defaultAlpha": 0.5,
-      "defaultColor": "0x000000",
-      "hidden": false,
-      "keyframes": [
-        "fdd5feb1-f2a1-46a8-91af-0e6cfe61b202"
-      ],
-      "locked": false,
-      "name": "hurtbox0",
-      "pluginMetadata": {
-        "com.fraymakers.FraymakersMetadata": {
-          "collisionBoxType": "HURT_BOX",
-          "index": 0
-        }
-      },
-      "type": "COLLISION_BOX"
     },
     {
       "$id": "10410003-7cf9-4332-bae2-a178d3778703",
@@ -46590,24 +46381,6 @@
         }
       },
       "type": "COLLISION_BOX"
-    },
-    {
-      "$id": "9a0dd3a5-46f1-47ef-a176-c0af8317a522",
-      "hidden": false,
-      "keyframes": [
-        "235264de-74a9-44a1-a8a1-117dc90f29c3",
-        "867925dc-c09c-448c-af8f-a5e25e86b768",
-        "ae002eaa-4e75-498e-8859-7af02f2ff2b6",
-        "d684593c-a0fe-4093-9ea9-6748bfb27a14",
-        "df7570de-77e9-4aee-a690-b23eda47eec5",
-        "e79fb3e1-d031-4258-8d28-25a80a93a0be"
-      ],
-      "language": "hscript",
-      "locked": false,
-      "name": "Frame Script Layer",
-      "pluginMetadata": {
-      },
-      "type": "FRAME_SCRIPT"
     },
     {
       "$id": "5801c48d-9e4c-4e5a-8a54-1a4d6d5e8ab0",
@@ -56102,6 +55875,38 @@
       "pluginMetadata": {
       },
       "type": "IMAGE"
+    },
+    {
+      "$id": "b83bb00f-b7ca-493e-aec6-de9ffe941242",
+      "defaultAlpha": 0.5,
+      "defaultColor": "0x000000",
+      "hidden": false,
+      "keyframes": [
+        "d3b65f4c-884c-4d10-b304-832062769fbf"
+      ],
+      "locked": false,
+      "name": "hurtbox0",
+      "pluginMetadata": {
+        "com.fraymakers.FraymakersMetadata": {
+          "collisionBoxType": "HURT_BOX",
+          "index": 1
+        }
+      },
+      "type": "COLLISION_BOX"
+    },
+    {
+      "$id": "de68bb53-cfda-491c-b0f2-546e214bb0e1",
+      "hidden": false,
+      "keyframes": [
+        "bea38d3c-5389-4f54-837f-802163651c11",
+        "2566277d-8a67-424d-8ae2-4a8b38a403d2",
+        "2add34d1-7ab0-4b65-84f5-d1b47f925eba",
+        "1e81a5f6-0776-488f-8d6a-99b56ba68ec8"
+      ],
+      "locked": false,
+      "name": "Kylihim1",
+      "pluginMetadata": {},
+      "type": "IMAGE"
     }
   ],
   "paletteMap": {
@@ -56119,63 +55924,18 @@
   ],
   "symbols": [
     {
-      "$id": "cbba3953-7f87-4718-bef2-5e9c18f3768c",
-      "alpha": 1,
-      "imageAsset": "dec0124e-42f1-4378-9b0b-ef211e476828",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "6a53da6c-2374-435a-ba8b-629d333e8866",
-      "alpha": 1,
-      "imageAsset": "6a6178c5-24d3-4bb1-aa3e-3fdf85aa0ae4",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "d5f95589-1e06-4b89-adc1-d3fc9fcdd847",
-      "alpha": 0.5,
-      "color": "0xfcba03",
-      "pivotX": 25.5,
-      "pivotY": 43,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 51,
-      "scaleY": 86,
-      "type": "COLLISION_BOX",
-      "x": -26,
-      "y": -86
-    },
-    {
       "$id": "6dc8c8e1-9624-4f99-8f2f-293c9f10bb75",
       "alpha": 0.5,
       "color": "0xfcba03",
-      "pivotX": 15,
+      "pivotX": 20,
       "pivotY": 38,
       "pluginMetadata": {
       },
       "rotation": 0,
-      "scaleX": 29,
+      "scaleX": 39,
       "scaleY": 75,
       "type": "COLLISION_BOX",
-      "x": -9,
+      "x": -19,
       "y": -75
     },
     {
@@ -61738,186 +61498,6 @@
       "type": "COLLISION_BOX",
       "x": -43.00000000000001,
       "y": -50.000000000000014
-    },
-    {
-      "$id": "d18f653d-42b7-434f-9f65-cc8678e60825",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "e4d784d1-1724-4077-80b7-480955343b30",
-      "alpha": 1,
-      "imageAsset": "cae98dd0-287f-4879-9930-be75f61a35cd",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "f797ea99-9e54-4308-8aed-659b935b780b",
-      "alpha": 1,
-      "imageAsset": "6a6178c5-24d3-4bb1-aa3e-3fdf85aa0ae4",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "afb9712c-d902-4a0b-94c7-45f06aaf32ba",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "e9e5cdae-be85-4104-967d-afc37eeca2db",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "0049f588-2af7-4bbe-9fae-375d933d94ce",
-      "alpha": 1,
-      "imageAsset": "cae98dd0-287f-4879-9930-be75f61a35cd",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "a1678518-ef67-42c9-b8ff-caaf327e1c76",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "45409eb7-201e-4c5a-b166-9bf748ccf011",
-      "alpha": 1,
-      "imageAsset": "6a6178c5-24d3-4bb1-aa3e-3fdf85aa0ae4",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "7b32ccd2-f3cc-467d-94ea-95555be2f582",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "524b9be9-5efe-4eb8-afac-5f74b2110fe9",
-      "alpha": 1,
-      "imageAsset": "cae98dd0-287f-4879-9930-be75f61a35cd",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "7a487f1b-4a81-4478-93cf-ab2496cfc2f0",
-      "alpha": 1,
-      "imageAsset": "65864b0c-dc1e-462e-8afc-522a78acf913",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
-    },
-    {
-      "$id": "d87335ed-ace1-4e97-bc58-90ca9509ad00",
-      "alpha": 1,
-      "imageAsset": "6a6178c5-24d3-4bb1-aa3e-3fdf85aa0ae4",
-      "pivotX": 26,
-      "pivotY": 86,
-      "pluginMetadata": {
-      },
-      "rotation": 0,
-      "scaleX": 1,
-      "scaleY": 1,
-      "type": "IMAGE",
-      "x": -26,
-      "y": -86
     },
     {
       "$id": "c28b1469-dd11-4722-b787-e234d993ff4e",
@@ -107521,6 +107101,76 @@
       "type": "IMAGE",
       "x": -60.19,
       "y": -119.27
+    },
+    {
+      "$id": "c834439e-d9d8-4c33-8e9e-e5c0e33b226b",
+      "alpha": 0.5,
+      "color": "0xfcba03",
+      "pivotX": 20,
+      "pivotY": 38,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 39,
+      "scaleY": 75,
+      "type": "COLLISION_BOX",
+      "x": -19,
+      "y": -75
+    },
+    {
+      "$id": "9a9f5bc2-4693-494f-b973-6a736132ee78",
+      "alpha": 1,
+      "imageAsset": "e7ed7029-a8e9-4091-aa2e-7fdd997eae2f",
+      "pivotX": 238,
+      "pivotY": 279,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 0.278,
+      "scaleY": 0.278,
+      "type": "IMAGE",
+      "x": -60.19,
+      "y": -119.27
+    },
+    {
+      "$id": "0d1f9ed0-579c-43da-9ad6-b1057364dd74",
+      "alpha": 1,
+      "imageAsset": "edee2e5d-c51b-485a-a779-5fec5207e8b3",
+      "pivotX": 238,
+      "pivotY": 279,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 0.278,
+      "scaleY": 0.278,
+      "type": "IMAGE",
+      "x": -59.91,
+      "y": -119.55
+    },
+    {
+      "$id": "d84a7a7f-0fda-4972-8732-e570cba4bc99",
+      "alpha": 1,
+      "imageAsset": "78890c30-e0cc-4534-a5b5-378a7ad16413",
+      "pivotX": 238,
+      "pivotY": 279,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 0.278,
+      "scaleY": 0.278,
+      "type": "IMAGE",
+      "x": -60.33,
+      "y": -119.83
+    },
+    {
+      "$id": "39ebf025-fa50-4377-a8f4-a193850066cd",
+      "alpha": 1,
+      "imageAsset": "edee2e5d-c51b-485a-a779-5fec5207e8b3",
+      "pivotX": 238,
+      "pivotY": 279,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 0.278,
+      "scaleY": 0.278,
+      "type": "IMAGE",
+      "x": -59.91,
+      "y": -119.55
     }
   ],
   "tags": [
