@@ -4,7 +4,8 @@
       "$id": "f5f1da9c-1031-4417-be62-1f0eef4451d6",
       "layers": [
         "364f7d26-50ec-477e-8706-36dc0ce5b178",
-        "983d934f-e6c0-40fb-8a00-4cac7d0945a5"
+        "983d934f-e6c0-40fb-8a00-4cac7d0945a5",
+        "66a67b29-bf4f-492c-b701-853009c85b41"
       ],
       "name": "revival",
       "pluginMetadata": {
@@ -43459,6 +43460,15 @@
       "tweenType": "LINEAR",
       "tweened": false,
       "type": "COLLISION_BOX"
+    },
+    {
+      "$id": "9afdbdc5-b3fc-447a-bd7e-5530921bcbd1",
+      "length": 1,
+      "pluginMetadata": {},
+      "symbol": "f8aae93d-7e29-46e4-800b-8796bda7e64e",
+      "tweenType": "LINEAR",
+      "tweened": false,
+      "type": "IMAGE"
     }
   ],
   "layers": [
@@ -56079,6 +56089,17 @@
       "pluginMetadata": {
       },
       "type": "COLLISION_BOX"
+    },
+    {
+      "$id": "66a67b29-bf4f-492c-b701-853009c85b41",
+      "hidden": false,
+      "keyframes": [
+        "9afdbdc5-b3fc-447a-bd7e-5530921bcbd1"
+      ],
+      "locked": false,
+      "name": "Kylihim1",
+      "pluginMetadata": {},
+      "type": "IMAGE"
     }
   ],
   "paletteMap": {
@@ -56144,16 +56165,16 @@
       "$id": "6dc8c8e1-9624-4f99-8f2f-293c9f10bb75",
       "alpha": 0.5,
       "color": "0xfcba03",
-      "pivotX": 25.5,
-      "pivotY": 43,
+      "pivotX": 15,
+      "pivotY": 38,
       "pluginMetadata": {
       },
       "rotation": 0,
-      "scaleX": 51,
-      "scaleY": 86,
+      "scaleX": 29,
+      "scaleY": 75,
       "type": "COLLISION_BOX",
-      "x": -26,
-      "y": -86
+      "x": -9,
+      "y": -75
     },
     {
       "$id": "efc939a2-fc58-4f03-b802-9d1edda75acc",
@@ -107483,6 +107504,20 @@
       "type": "COLLISION_BOX",
       "x": -34.013456638244705,
       "y": -93
+    },
+    {
+      "$id": "f8aae93d-7e29-46e4-800b-8796bda7e64e",
+      "alpha": 1,
+      "imageAsset": "e7ed7029-a8e9-4091-aa2e-7fdd997eae2f",
+      "pivotX": 238,
+      "pivotY": 279,
+      "pluginMetadata": {},
+      "rotation": 0,
+      "scaleX": 0.278,
+      "scaleY": 0.278,
+      "type": "IMAGE",
+      "x": -60.19,
+      "y": -119.27
     }
   ],
   "tags": [
