@@ -4,8 +4,7 @@
       "$id": "f5f1da9c-1031-4417-be62-1f0eef4451d6",
       "layers": [
         "364f7d26-50ec-477e-8706-36dc0ce5b178",
-        "983d934f-e6c0-40fb-8a00-4cac7d0945a5",
-        "58a05a19-4ad1-4dd8-87bb-c603ff1493c7"
+        "983d934f-e6c0-40fb-8a00-4cac7d0945a5"
       ],
       "name": "revival",
       "pluginMetadata": {
@@ -43460,15 +43459,6 @@
       "tweenType": "LINEAR",
       "tweened": false,
       "type": "COLLISION_BOX"
-    },
-    {
-      "$id": "5665df61-e234-4889-8858-36eb64e5dee5",
-      "length": 1,
-      "pluginMetadata": {},
-      "symbol": null,
-      "tweenType": "LINEAR",
-      "tweened": false,
-      "type": "IMAGE"
     }
   ],
   "layers": [
@@ -56089,17 +56079,6 @@
       "pluginMetadata": {
       },
       "type": "COLLISION_BOX"
-    },
-    {
-      "$id": "58a05a19-4ad1-4dd8-87bb-c603ff1493c7",
-      "hidden": false,
-      "keyframes": [
-        "5665df61-e234-4889-8858-36eb64e5dee5"
-      ],
-      "locked": false,
-      "name": "Image 0",
-      "pluginMetadata": {},
-      "type": "IMAGE"
     }
   ],
   "paletteMap": {
